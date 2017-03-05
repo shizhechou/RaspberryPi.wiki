@@ -29,7 +29,7 @@
   
 ## Add-ons  
   
-1. [Youtube](http://kodi.wiki/view/Add-on:YouTube)
+1. [Youtube](http://kodi.wiki/view/Add-on:YouTube)  
 When play youtube some time, it will show "Qouta Exceeded"  
 Follow this [webpage](https://www.howtogeek.com/273956/how-to-fix-kodis-youtube-quota-exceeded-problem/) to fix it.  
   
