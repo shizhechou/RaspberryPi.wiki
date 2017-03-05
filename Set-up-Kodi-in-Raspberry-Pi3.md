@@ -33,7 +33,7 @@
 When play youtube some time, it will show "Qouta Exceeded"  
 Follow this [webpage](https://www.howtogeek.com/273956/how-to-fix-kodis-youtube-quota-exceeded-problem/) to fix it.  
   
-2. [https://github.com/taxigps/xbmc-addons-chinese](Chinese add-ons)  
+2. [Chinese add-ons](https://github.com/taxigps/xbmc-addons-chinese)  
 A. Download zip file and copy it by USB or Samba.  
 B. In System -> Settings -> add-on, select install from zip  
 C. Modify language from System -> Interface  
