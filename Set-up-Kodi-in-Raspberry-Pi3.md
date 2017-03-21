@@ -38,7 +38,9 @@ A. Download zip file and copy it by USB or Samba.
 B. In System -> Settings -> add-on, select install from zip  
 C. Modify language from System -> Interface  
 D. It has many add-ons like Youku, iQiYi, but they are can't play. Need to check why.  
-  
+
+3. [Exodus](http://bestforkodi.com/install-exodus-addon-kodi/?)  
+
 ## Remote Control  
 1. Android device  
 [Kore, Official Remote for Kodi](https://play.google.com/store/apps/details?id=org.xbmc.kore)  
